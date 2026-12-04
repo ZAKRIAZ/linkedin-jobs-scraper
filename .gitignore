@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets: keep your Apify token out of git
+.env
+.env.*
+
+# Your own scrape output
+jobs.json
+jobs.jsonl
+jobs.csv
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store

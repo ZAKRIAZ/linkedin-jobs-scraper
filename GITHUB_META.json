@@ -1,0 +1,15 @@
+{
+  "name": "linkedin-jobs-scraper",
+  "description": "LinkedIn jobs scraper and LinkedIn jobs API for Python, CLI and cURL: jobs by title and place to JSON or CSV. Runs on Apify with your token. No LinkedIn login.",
+  "homepage": "https://apify.com/flash_scraper/linkedin-jobs-scraper",
+  "topics": [
+    "linkedin-jobs-scraper",
+    "linkedin-scraper",
+    "linkedin-jobs",
+    "linkedin-jobs-api",
+    "job-scraper",
+    "python",
+    "apify",
+    "web-scraping"
+  ]
+}

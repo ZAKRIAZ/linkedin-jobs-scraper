@@ -1,0 +1,7 @@
+{
+  "locations": ["Austin, TX", "Dallas, TX", "Houston, TX"],
+  "datePosted": "r604800",
+  "experienceLevel": ["2", "3"],
+  "titleExclude": ["travel", "manager"],
+  "excludeAgencies": true
+}
