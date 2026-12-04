@@ -19,7 +19,7 @@ shows it, seniority, employment type, industry, Easy Apply or external, a 0-100 
 
 ## Quick start: LinkedIn job scraper in Python
 
-1. Copy your API token from Apify Console > Settings > [API & Integrations](https://console.apify.com/settings/integrations) and put it in the `APIFY_TOKEN` environment variable.
+1. Create a token (Apify Console > Settings > [API & Integrations](https://console.apify.com/settings/integrations) > Create a new token; Apify shows its value only once) and put it in the `APIFY_TOKEN` environment variable.
 2. `pip install apify-client`
 3. Run this ([examples/quickstart.py](examples/quickstart.py)):
 
