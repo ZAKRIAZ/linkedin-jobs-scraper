@@ -302,6 +302,11 @@ Schedule the actor in Apify (Schedules) with `onlyNewJobs: true`, and add a `web
 when new jobs land. The first run is the baseline; later runs deliver and bill only postings that are not in its
 90-day memory, and a quiet run delivers nothing. On the command line, add `--only-new`.
 
+## Guides
+
+- [LinkedIn, Indeed and Glassdoor Jobs in One CSV or API](https://zakriaz.github.io/flash-scrape-blog/linkedin-indeed-glassdoor-jobs-one-csv/): LinkedIn, Indeed and Glassdoor jobs in one table, with the same publisher's multi-board actor.
+- [Best Job Scraping APIs on Apify in 2026, Compared](https://zakriaz.github.io/flash-scrape-blog/best-job-scraping-apis-apify-2026/): a dated comparison of job scraping APIs on the Apify Store.
+
 ## License
 
 [MIT](LICENSE). This project is not affiliated with, endorsed by or sponsored by LinkedIn.
