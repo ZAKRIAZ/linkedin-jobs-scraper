@@ -9,7 +9,7 @@ shows it, seniority, employment type, industry, Easy Apply or external, a 0-100 
 > [LinkedIn Jobs Scraper](https://apify.com/flash_scraper/linkedin-jobs-scraper) actor on Apify
 > (`flash_scraper/linkedin-jobs-scraper`), published by Flash Scrape, who also maintain this repo. The scraping runs
 > on Apify, not on your machine: you need your own [Apify account](https://console.apify.com/sign-up) and API token,
-> and **Apify bills your Apify account** per delivered job, **from $2.00 per 1,000 jobs on the Free plan**
+> and **Apify bills your Apify account** per delivered job, **from $2.00 per 1,000 jobs on the Free plan** (read 2026-12-18)
 > ([pricing](#pricing)). The actor reads LinkedIn's public, logged-out job search and job pages.
 
 **Contents:** [Python quick start](#quick-start-linkedin-job-scraper-in-python) ·
@@ -211,7 +211,7 @@ What each column holds, and how often it is filled (the fill rates are the actor
 ## Pricing
 
 Pay per event: Apify bills your Apify account for each job the run delivers, plus a tiny start fee. Live prices
-on 2026-12-04; the current ones are always on the actor's
+read 2026-12-18 from the public Apify Store API; the current ones are always on the actor's
 [Pricing tab](https://apify.com/flash_scraper/linkedin-jobs-scraper/pricing).
 
 | Apify plan | Per delivered job | Per 1,000 jobs |
@@ -219,7 +219,7 @@ on 2026-12-04; the current ones are always on the actor's
 | Free | $0.002 | $2.00 |
 | Starter (Bronze discount) | $0.0018 | $1.80 |
 | Scale (Silver discount) | $0.0016 | $1.60 |
-| Business (Gold discount) and higher tiers | $0.0014 | $1.40 |
+| Business (Gold discount) | $0.0014 | $1.40 |
 
 - **Actor start:** $0.00005 per run (one event per GB of run memory, minimum one), on every plan.
 - Apify's Free plan comes with $5 of usage that renews monthly ([Apify pricing](https://apify.com/pricing)),
@@ -257,7 +257,7 @@ And beyond that:
   LinkedIn's public job search could not be read for any of the 1 search(es) ... No results were billed." Retry a
   few minutes later or set `proxyConfiguration`.
 - It covers LinkedIn only. For LinkedIn, Indeed and Glassdoor in one deduplicated run, the same publisher has the
-  [Job Board Scraper](https://apify.com/flash_scraper/multi-jobboard-scraper).
+  [Job Scraper API](https://apify.com/flash_scraper/multi-jobboard-scraper).
 - It never applies to jobs, Easy Apply included.
 
 **Responsible use.** The actor collects public job data only, from logged-out pages, and never signs in or
